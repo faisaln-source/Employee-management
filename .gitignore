@@ -1,42 +1,59 @@
-# See https://docs.github.com/get-started/getting-started-with-git/ignoring-files for more about ignoring files.
+# ========================
+# Spring Boot / Maven
+# ========================
+springboot-backend/target/
+springboot-backend/.mvn/wrapper/maven-wrapper.jar
+springboot-backend/.classpath
+springboot-backend/.project
+springboot-backend/.settings/
+springboot-backend/.springBeans
+springboot-backend/.sts4-cache
+springboot-backend/.apt_generated
+springboot-backend/.factorypath
+springboot-backend/HELP.md
+springboot-backend/.idea/
+springboot-backend/*.iws
+springboot-backend/*.iml
+springboot-backend/*.ipr
+springboot-backend/build/
+springboot-backend/.nb-gradle/
+springboot-backend/nbproject/private/
+springboot-backend/nbbuild/
+springboot-backend/nbdist/
 
-# Compiled output
-/dist
-/tmp
-/out-tsc
-/bazel-out
+# ========================
+# Angular / Node
+# ========================
+springboot-ui/dist/
+springboot-ui/tmp/
+springboot-ui/out-tsc/
+springboot-ui/bazel-out/
+springboot-ui/node_modules/
+springboot-ui/.angular/cache/
+springboot-ui/.sass-cache/
+springboot-ui/coverage/
+springboot-ui/typings/
 
-# Node
-/node_modules
-npm-debug.log
-yarn-error.log
-
-# IDEs and editors
-.idea/
-.project
-.classpath
-.c9/
-*.launch
-.settings/
-*.sublime-workspace
-
-# Visual Studio Code
+# ========================
+# IDE & Editor
+# ========================
 .vscode/*
 !.vscode/settings.json
 !.vscode/tasks.json
 !.vscode/launch.json
 !.vscode/extensions.json
-.history/*
+.idea/
+.history/
+*.sublime-workspace
 
-# Miscellaneous
-/.angular/cache
-.sass-cache/
-/connect.lock
-/coverage
-/libpeerconnection.log
-testem.log
-/typings
-
-# System files
+# ========================
+# OS Files
+# ========================
 .DS_Store
 Thumbs.db
+
+# ========================
+# Logs
+# ========================
+npm-debug.log
+yarn-error.log
